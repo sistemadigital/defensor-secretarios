@@ -1306,20 +1306,6 @@
             filter: drop-shadow(0 0 8px rgba(255, 140, 0, 0.5));
         }
 
-        /* ===== GIF AYUDANTE IA EN FOOTER (móvil) ===== */
-        .gif-ayudante-movil {
-            display: none;
-            width: 40px;
-            height: auto;
-            cursor: pointer;
-            border-radius: 8px;
-            box-shadow: 0 0 12px rgba(255, 140, 0, 0.5);
-            transition: transform 0.2s;
-        }
-        .gif-ayudante-movil:hover {
-            transform: scale(1.1);
-        }
-
         /* ===== RESPONSIVE – IMAGEN CENTRADA Y AJUSTADA ===== */
         @media (max-width: 768px) {
             .welcome-message {
@@ -1455,12 +1441,6 @@
                 width: 200px;
                 right: 0;
                 left: auto;
-            }
-            .btn-asistente-ia {
-                display: none !important;
-            }
-            .gif-ayudante-movil {
-                display: block !important;
             }
         }
 
@@ -1933,7 +1913,7 @@
           .btn-pie:hover::before{opacity:1;visibility:visible;transform:translate(-50%,0) rotate(45deg)}
         }
 
-        /* Móvil / ventanas angostas (el botón Ayudante se oculta y lo reemplaza el GIF) */
+        /* Móvil / ventanas angostas (el botón "IA" se mantiene visible, igual que en escritorio) */
         @media (max-width:768px){
           .btn-pie{width:32px;height:32px}
           .btn-pie svg{width:16px;height:16px}
@@ -2064,9 +2044,6 @@
             <button type="button" class="btn-pie btn-buscador" id="btnBuscadorCaratulas" data-tip="Buscador Caratulas y NNyA" aria-label="Buscador Caratulas y NNyA" onclick="loadPage('https://defensoria6.github.io/pase-digital/buscador')">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg>
             </button>
-
-            <!-- GIF ayudante IA (solo móvil) -->
-            <img src="https://github.com/sistemadigital/iconos/blob/main/vector.gif?raw=true" alt="Ayudante IA" class="gif-ayudante-movil" onclick="loadPage('https://defensoria6.github.io/ayudanteIA/')" />
 
             <div class="event-banner" id="eventBanner">
                 <p id="bannerText">Cargando eventos...</p>
@@ -2275,7 +2252,7 @@
         if (bdayModal) { bdayModal.addEventListener('click', (e) => { if (e.target === bdayModal) { cerrarModalCumpleanos(); } }); }
 
         // ============================================================
-        // BOTÓN "Ayudante IA Defensoria Oficial" (escritorio) + GIF móvil (ya en HTML)
+        // BOTÓN "Ayudante IA Defensoria Oficial" (letras "IA", escritorio y móvil)
         // ============================================================
         (function() {
             document.addEventListener('DOMContentLoaded', function() {
